@@ -6,5 +6,5 @@
 *.grb
 *.zip
 *.part
-*.pdf
+/documents
 *.md

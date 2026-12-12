@@ -1,0 +1,9 @@
+.cdsapirc
+/data/*
+!/data/*.py
+*.nc
+*.grib
+*.grb
+*.zip
+*.part
+*.tmp
